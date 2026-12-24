@@ -1,0 +1,69 @@
+<p align="center"><img src="images/icon.png" width="128" alt="Low Sun"></p>
+<h1 align="center">Low Sun Mac 和 Windows 原生版</h1>
+<p align="center">滑板速降游戏 <a href="https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA">Low Sun</a> 的原生移植版。</p>
+<p align="center"><a href="https://github.com/okooo5km/LowSun/releases/latest"><b>下载最新版本</b></a></p>
+<p align="center"><a href="README.md">English</a> · 简体中文</p>
+
+![Low Sun](images/screenshot.webp)
+
+## 署名
+
+**原作者是 [Brandon Galang（@brandongalang）](https://x.com/brandongalang)。** 原版是用 Claude Opus 5.6 做的 WebGPU 网页游戏，以公开的 Claude Artifact 形式发布，[在浏览器里就能玩](https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA)，[原帖在这里](https://x.com/brandongalang/status/2135105706399613052)。
+
+Mac 版和 Windows 版由 [@okooo5km](https://x.com/okooo5km) 制作，是非官方的移植作品：Mac 版用 Swift + Metal 重写，Windows 版用 C++ + Direct3D 12 重写。关卡、美术和声音都来自原版，权利归原作者所有；本项目与 Brandon Galang 和 Anthropic 没有隶属关系，也未经其背书。如果你是原作者，希望调整或下架任何内容，请提 issue。
+
+## 原生版多了什么
+
+- 支持 4K 和高刷新率屏幕，带超分和动态分辨率
+- 窗口和全屏，Mac 版还有无边框模式
+- 画质、声音、按键设置，还有性能浮层
+- 支持键盘和手柄
+- 中英双语
+
+## 安装
+
+**Mac**：打开 `LowSun.dmg`，把图标拖进「应用程序」。应用已签名并通过苹果公证。
+
+**Windows**：把压缩包整个解压，再运行 `LowSun.exe`，不用安装。游戏没有代码签名，第一次打开可能提示「Windows 已保护你的电脑」，点**更多信息**，再点**仍要运行**。
+
+## 系统要求
+
+| | Mac | Windows |
+|---|---|---|
+| 系统 | macOS 26 或更高版本 | 64 位 Windows 10 21H2 或更新 |
+| 硬件 | Apple 芯片 | 支持 DirectX 12（功能级别 12_0）的显卡 |
+| 测试过 | M5 Pro、M1 Pro | RTX 3070、RX 7900 XT |
+
+下面是我们的测试设备，不是游戏的上限。两台 PC 都已经跑满屏幕的刷新率，换刷新率更高的屏幕，帧率可能还会更高。画面经超分放大到输出分辨率。
+
+| 我们的测试设备 | 输出 | 平均 |
+|---|---|---|
+| MacBook Pro 14 英寸，M1 Pro（「中」预设） | 3024×1964，120 Hz | 103～117 帧 |
+| RTX 3070（默认画质） | 3840×2400，60 Hz | 60 帧 |
+| RX 7900 XT（默认画质） | 3840×2160，120 Hz | 120 帧 |
+
+在 M1、M2 上想要更清晰，可以选「高」预设，或把帧率上限设成 60。
+
+## 操作
+
+| 动作 | 按键 |
+|---|---|
+| 转向 | ← → 或 A D |
+| 抱团加速 | ↑ 或 W |
+| 侧滑 | 空格、Shift、↓ 或 S |
+| 重新开始 | R |
+| 暂停 | Esc 或 P |
+| 隐藏界面 | H |
+| 性能浮层 | F |
+| 全屏 | Mac：⌃⌘F 或 ⌥回车 · Windows：Alt+回车 |
+
+按键可以在设置里改。两个平台都能用手柄。Windows 上请用 Xbox 手柄，或有 Xbox（XInput）模式的手柄；实测过盖世小鸡 Nova 2 Lite，Xbox 模式，走无线接收器。PS4、PS5 手柄，以及切到 PS4 模式的手柄，在 Windows 上不能直接用；Steam 之类的工具也许能转换，但我们没测过。
+
+## Windows 版说明
+
+- 没有帧生成、无边框模式和扳机阻力。
+- 每条路线第一次进会多等几秒，显卡驱动在准备着色器。
+- 还没测过：HDR 显示器、插拔显示器、睡眠唤醒、Intel 显卡和较老的 AMD 显卡。
+- 设置和成绩在 `%APPDATA%\LowSun`；日志和崩溃记录在 `%LOCALAPPDATA%\LowSun`，只留在你的电脑上。
+
+源码暂未公开。
