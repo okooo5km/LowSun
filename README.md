@@ -20,7 +20,7 @@ The Mac and Windows editions are by [@okooo5km](https://x.com/okooo5km). They ar
 - 4K and high refresh rate displays, with upscaling and dynamic resolution
 - Windowed and full screen, plus a borderless mode on Mac
 - Graphics, sound and control settings, and a performance overlay
-- Keyboard and game controller support
+- Keyboard and game controllers, with button icons that match your controller
 - English and Simplified Chinese
 
 ## Install
@@ -60,11 +60,15 @@ For a sharper picture on M1 and M2, pick the High preset or limit the frame rate
 | Performance overlay | F |
 | Full screen | Mac: ⌃⌘F or ⌥Return · Windows: Alt+Enter |
 
-Keys can be changed in Settings. Game controllers work on both. On Windows, use an Xbox controller or one with an Xbox (XInput) mode; tested with a GameSir Nova 2 Lite in Xbox mode over its wireless receiver. PS4 and PS5 controllers, and controllers switched to PS4 mode, don't work directly on Windows. A tool such as Steam Input may translate them, but we haven't tested that.
+Keys can be changed in Settings. On the course screen, Space always starts the ride and Return presses the highlighted button.
+
+Game controllers work on both. The game recognizes Xbox, PlayStation and Nintendo controllers and shows matching button icons; if it guesses wrong, pick yours in Settings → Controls. With Nintendo icons, the right A confirms and the lower B goes back.
+
+The only controller we have played with is a GameSir Nova 2 Lite in Xbox mode over its wireless receiver. Since 1.2 the Windows edition also reads PS4, PS5 and Switch Pro controllers directly, but we have only tested that in simulation. If a controller misbehaves on Windows, run `LowSun.exe --no-hid` to use Xbox-style controllers only, and please open an issue.
 
 ## Notes for Windows
 
-- No frame generation, no borderless mode and no trigger resistance.
+- No frame generation and no borderless mode.
 - The first ride on each course takes a few seconds longer to load while the graphics driver prepares its shaders.
 - Not tested yet: HDR displays, plugging displays in and out, sleep and wake, Intel graphics and older AMD cards.
 - Settings and best times are in `%APPDATA%\LowSun`; logs and crash reports are in `%LOCALAPPDATA%\LowSun` and stay on your PC.
