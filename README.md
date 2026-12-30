@@ -19,6 +19,7 @@ The Mac and Windows editions are by [@okooo5km](https://x.com/okooo5km). They ar
 
 - Twenty-Two Bends, a new course through a stone forest in Gansu, China
 - Ghost race: chase a see-through version of your own fastest run
+- Sign in to sync your best time, top score and fastest ghost for each course across Mac and Windows
 - Updates inside the game: download while you ride, restart when you like
 - An optional online leaderboard, also at [lowsun.5km.tech](https://lowsun.5km.tech)
 - 4K and high refresh rate displays, with upscaling and dynamic resolution
@@ -86,6 +87,6 @@ The only controller we have played with is a GameSir Nova 2 Lite in Xbox mode ov
 
 ## Leaderboard and privacy
 
-Signing in is optional. The code is sent by email, and our database keeps only a salted hash of the address. Your nickname, avatar, platform and best results are public. Ghost recordings stay on your computer.
+Signing in is optional. The code is sent by email, and our database keeps only a salted hash of the address. Your nickname, avatar, platform and best results are public. Starting with 1.3.1, signing in uploads your fastest valid ghost for each course to your account so you can race it on other devices. Only you can access these recordings. Guest recordings stay on the device.
 
 The source code is not published yet.
