@@ -13,10 +13,14 @@
 - Play the original in your browser: [claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA](https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA)
 - The original post: [x.com/brandongalang/status/2135105706399613052](https://x.com/brandongalang/status/2135105706399613052)
 
-The Mac and Windows editions are by [@okooo5km](https://x.com/okooo5km). They are unofficial fan ports: the Mac edition is written in Swift and Metal, the Windows edition in C++ and Direct3D 12. The courses, artwork and sounds come from the original and belong to its author. This project is not affiliated with or endorsed by Brandon Galang or Anthropic. If you are the author and would like anything changed or taken down, please open an issue.
+The Mac and Windows editions are by [@okooo5km](https://x.com/okooo5km). They are unofficial fan ports: the Mac edition is written in Swift and Metal, the Windows edition in C++ and Direct3D 12. The Coast, Canyon and Forest courses, the characters and the sounds come from the original and belong to its author. Twenty-Two Bends is a course we added, built partly with the original's materials. This project is not affiliated with or endorsed by Brandon Galang or Anthropic. If you are the author and would like anything changed or taken down, please open an issue.
 
 ## What the native editions add
 
+- Twenty-Two Bends, a new course through a stone forest in Gansu, China
+- Ghost race: chase a see-through version of your own fastest run
+- Updates inside the game: download while you ride, restart when you like
+- An optional online leaderboard, also at [lowsun.5km.tech](https://lowsun.5km.tech)
 - 4K and high refresh rate displays, with upscaling and dynamic resolution
 - Windowed and full screen, plus a borderless mode on Mac
 - Graphics, sound and control settings, and a performance overlay
@@ -25,9 +29,14 @@ The Mac and Windows editions are by [@okooo5km](https://x.com/okooo5km). They ar
 
 ## Install
 
-**Mac**: open `LowSun.dmg` and drag the app to Applications. The app is signed and notarized.
+**Mac** — Open [LowSun.dmg](https://github.com/okooo5km/LowSun/releases/latest/download/LowSun.dmg) and drag the app to Applications. The app is signed and notarized.
 
-**Windows**: unzip the whole folder, then run `LowSun.exe`. There is nothing to install. The game isn't code-signed, so Windows may show "Windows protected your PC" the first time: click **More info**, then **Run anyway**.
+**Windows**
+
+- **Installer (recommended)** — Run [LowSun-Setup.exe](https://github.com/okooo5km/LowSun/releases/latest/download/LowSun-Setup.exe), then launch Low Sun from the Start menu. The default location, `%LOCALAPPDATA%\Programs\Low Sun`, needs no administrator rights. Uninstall from Settings → Apps. Your records, ghost recordings and settings are kept by default.
+- **Portable ZIP** — Extract [LowSun-Windows-x64.zip](https://github.com/okooo5km/LowSun/releases/latest/download/LowSun-Windows-x64.zip) to a folder you can write to, then run `LowSun.exe`. Keep the whole folder together so in-game updates work.
+
+Both versions use the same saves. Close the game before reinstalling. The installer and game are unsigned. If Windows shows “Windows protected your PC”, verify the file’s SHA-256 against the [release page](https://github.com/okooo5km/LowSun/releases/latest) before choosing **More info → Run anyway**.
 
 ## Requirements
 
@@ -54,13 +63,15 @@ For a sharper picture on M1 and M2, pick the High preset or limit the frame rate
 | Steer | ← → or A D |
 | Tuck for speed | ↑ or W |
 | Slide | Space, Shift, ↓ or S |
+| Ghost race on or off | G |
+| See the update, when there is one | U |
 | Restart | R |
 | Pause | Esc or P |
 | Hide the HUD | H |
 | Performance overlay | F |
 | Full screen | Mac: ⌃⌘F or ⌥Return · Windows: Alt+Enter |
 
-Keys can be changed in Settings. On the course screen, Space always starts the ride and Return presses the highlighted button.
+Keys can be changed in Settings. On the course screen, ← → changes course, Q and E change map, Space always starts the ride and Return presses the highlighted button.
 
 Game controllers work on both. The game recognizes Xbox, PlayStation and Nintendo controllers and shows matching button icons; if it guesses wrong, pick yours in Settings → Controls. With Nintendo icons, the right A confirms and the lower B goes back.
 
@@ -72,5 +83,9 @@ The only controller we have played with is a GameSir Nova 2 Lite in Xbox mode ov
 - The first ride on each course takes a few seconds longer to load while the graphics driver prepares its shaders.
 - Not tested yet: HDR displays, plugging displays in and out, sleep and wake, Intel graphics and older AMD cards.
 - Settings and best times are in `%APPDATA%\LowSun`; logs and crash reports are in `%LOCALAPPDATA%\LowSun` and stay on your PC.
+
+## Leaderboard and privacy
+
+Signing in is optional. The code is sent by email, and our database keeps only a salted hash of the address. Your nickname, avatar, platform and best results are public. Ghost recordings stay on your computer.
 
 The source code is not published yet.
